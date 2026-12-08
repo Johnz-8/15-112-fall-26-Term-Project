@@ -1,0 +1,63 @@
+Ecosystem Life
+==============
+
+Conway's Game of Life, grown into a four-species food chain, with three
+levels that each have a different kind of goal, plus a sandbox.
+
+How to run
+----------
+Run main.py (needs cmu_graphics).
+
+Feature list
+------------
+1. Food chain (OOP with inheritance). Plant, Herbivore, Predator,
+   Scavenger and Corpse are classes under Creature. Animal adds energy and
+   eating, and Hunter adds pouncing and breeding. Each species only sets
+   its own numbers or overrides the methods it does differently.
+   - Plants spread, faster on fertile ground and in spring, slower in
+     autumn and winter.
+   - Herbivores eat plants, and their herds follow a Conway-style rule
+     (born with exactly 3 herbivore neighbors if a plant is next to the
+     cell, survive with 1 to 5).
+   - Predators pounce on herbivores within 2 cells and sometimes leave a
+     child behind. Scavengers do the same with corpses.
+   - Starved or old herbivores and predators leave corpses, which rot
+     after 15 generations. Scavengers leave nothing, so they can't live
+     off each other.
+2. Zones and seasons. Fertile ground doubles plant growth and toxic
+   ground blocks all births. On the board, plants on fertile ground are
+   a richer green, and creatures on toxic ground get a purple outline.
+   Level 3 and the sandbox cycle through four seasons that change plant
+   growth.
+3. Levels with different goals (Goal subclasses):
+   - Level 1, Bloom: reach a target (150 herbivores at once, by
+     generation 120).
+   - Level 2, Pest Control: hold one species down while protecting
+     another (keep herbivores below 10 for 20 generations in a row, from
+     eight starting herds, by generation 200; lose if plants drop below
+     350).
+   - Level 3, Equilibrium: hold a balance (all four species at 5+ for 20
+     generations in a row, through the seasons, by generation 300).
+   Levels also end early once they can't be won: a needed species is
+   extinct with none left to place, or too little time is left.
+   Each level has a placement budget per brush. You can place at any time.
+   Creatures go only on empty cells (animals may also go on plants), so
+   you can't paint over animals; ground brushes work on any cell.
+4. Sandbox: every brush, no budget, an eraser, and no goal.
+5. Interactive UI: title, level select, help, game and result screens;
+   clickable brush and control buttons with hover highlights; left-drag
+   painting and right-drag rectangle fill with a cell-count preview; and
+   a speed control from 0.5 to 30 generations a second (Up / Down).
+6. Stats dashboard: goal progress bar, season indicator, and a count and
+   a 100-generation sparkline for each species. Hovering over a cell shows
+   its species, age, energy and ground.
+
+Grading shortcuts
+-----------------
+These work on any screen (also listed on the help screen, press H):
+    1 / 2 / 3   jump straight to level 1, 2 or 3
+    0           jump to the sandbox
+    H           open or close the help screen
+On the game screen:
+    F           fast-forward 50 generations
+    W / L       force a win or a loss, to see the result screen

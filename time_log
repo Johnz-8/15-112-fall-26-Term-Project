@@ -1,0 +1,52 @@
+###############################################
+Total Time:  730 minutes
+###############################################
+
+###############################################
+Date: 27-Nov
+Start Time: 2:50pm
+End Time: 3:50pm
+Duration: 60 minutes
+Description: Ideate about project (how to expand upon the mini project).
+###############################################
+
+###############################################
+Date: 27-Nov
+Start Time: 3:50pm
+End Time: 5:50pm
+Duration: 120 minutes
+Description: Refactor the project (using OOP), clean up code, and debugging.
+###############################################
+
+###############################################
+Date: 28-Nov
+Start Time: 1:00pm
+End Time: 4:40pm
+Duration: 220 minutes
+Description: Adding the new features to the code, clean up code, debugging, and refactor the project further. (with 30 min UI/UX)
+###############################################
+
+###############################################
+Date: 29-Nov
+Start Time: 10:00am
+End Time: 12:30pm
+Duration: 150 minutes
+Description: Adding the new features to the code and debugging. (with 10 min UI/UX)
+###############################################
+
+###############################################
+Date: 29-Nov
+Start Time: 1:30pm
+End Time: 3:30pm
+Duration: 120 minutes
+Description: Adding the new features to the code.
+###############################################
+
+###############################################
+Date: 29-Nov
+Start Time: 5:30pm
+End Time: 6:30pm
+Duration: 60 minutes
+Description: Parameter tweaks; added fast-forward by up to 50 generations and shortcuts to force a win or loss.
+Tracked which levels were won during the current session.
+###############################################
